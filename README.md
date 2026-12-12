@@ -18,50 +18,6 @@ Currently exploring **LLMs, RAG, Cloud, WebRTC and scalable backend systems.**
 
 </div>
 
-## 📊 Live Coding Activity 
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-30%20hrs-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-10%20hrs%2050%20mins-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                104 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
-🌆 Daytime                576 commits         ███████████░░░░░░░░░░░░░░   44.10 % 
-🌃 Evening                378 commits         ███████░░░░░░░░░░░░░░░░░░   28.94 % 
-🌙 Night                  248 commits         █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-```
-📅 **I'm Most Productive on Friday** 
-
-```text
-Monday                   142 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-Tuesday                  112 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
-Wednesday                200 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
-Thursday                 137 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
-Friday                   417 commits         ████████░░░░░░░░░░░░░░░░░   31.93 % 
-Saturday                 165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
-Sunday                   133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
-<!--END_SECTION:waka-->
----
 # Tech Stack
 
 ## Languages
